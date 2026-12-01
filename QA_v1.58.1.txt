@@ -1,0 +1,1 @@
+11,895 baseline CSL objects preserved unchanged; 2 additions; 11,897 CSV rows. Local matching by DOI/title and book ISBN found no matching baseline record. Full Zotero duplicate check remains separate. No publication performed.

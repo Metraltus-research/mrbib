@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+message: "If you use this bibliographic corpus, please cite the archived version below."
+title: "Metraltus © Research Bibliography — Curated Multidisciplinary Corpus on Food Systems and Computational Food Identity"
+version: 1.58.1
+date-released: '2026-12-01'
+doi: 10.5281/zenodo.24439619
+url: https://zenodo.org/records/24439619
+authors:
+  - family-names: Galliano
+    given-names: Jean Franck
+    orcid: https://orcid.org/0009-0001-6579-9357
+abstract: "A curated multidisciplinary bibliographic corpus containing 11,897 records. Metadata only; no full texts or participant data."

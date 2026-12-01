@@ -1,0 +1,15 @@
+{
+  "source_doi": "10.5281/zenodo.24439619",
+  "archive_sha256": "aa53bced619e4371ec9b448df412d1ee4c1c9fa98d6373e8548627e3c39ada01",
+  "copied_files_sha256": {
+    "provenance/v1.58.1/LICENSES_v1.58.1.txt": "1a963a7b8116bf95200dbf38b6f3cb22af23020cac9a7c2345b802c13cf5cf39",
+    "provenance/v1.58.1/MANIFEST_SHA256_v1.58.1.txt": "975d7583b4dd10618b55cfd6d88717aa39ef7c61fe84ae4ab965f1a48079d52e",
+    "bibliography/Metraltus_Research_Bibliography_v1.58.1.bib": "d834f711b17c07832c6045683a8d34158a0007173043507ebe2136d90dafbee2",
+    "bibliography/Metraltus_Research_Bibliography_v1.58.1.csl.json": "413497d5f8fc166b2fc7dd2a2e3b3cd420fbe3c483e9f29a8afaf1e500432ae8",
+    "bibliography/Metraltus_Research_Bibliography_v1.58.1.csv": "c2d2b37b7b30929863288e13b3394b9a6927ac1681bc546aa871ffc052b5ae13",
+    "bibliography/Metraltus_Research_Bibliography_v1.58.1.ris": "2d03f3919e7d2acf331c1a4e8535270e822bd6056c36afdf28a2fbe36a480127",
+    "provenance/v1.58.1/QA_v1.58.1.txt": "d6643f043a512d2fcb29ff0c5ab71f4a0bc8ec867da84899081e44179ebfa847",
+    "provenance/v1.58.1/README_v1.58.1.txt": "afe68d2be3d7ab2c66707e189976e3d8acfebfedd9240e840cbbbb88b2f9c80d",
+    "provenance/v1.58.1/STATS_v1.58.1.json": "44c75025b91047c882a0bf116458ea0e6a053afbab26b36bb3f4f306f5712674"
+  }
+}
