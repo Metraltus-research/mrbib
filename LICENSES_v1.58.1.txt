@@ -1,8 +1,0 @@
-# Licences et exceptions — Metraltus © Research Bibliography v1.58.1
-
-- Métadonnées bibliographiques factuelles : **CC0 1.0**, dans la mesure juridiquement permise.
-- Documentation, méthodologie, annotations et classifications originales Metraltus © : **CC BY 4.0**, attribution à Metraltus © Research.
-- Titres, noms d'auteurs, identifiants, données factuelles et liens restent soumis aux droits et conditions applicables chez leurs sources.
-- Aucun texte intégral, fichier éditeur, pièce jointe Zotero ou contenu tiers protégé n'est redistribué dans ce paquet.
-
-Ces indications ne remplacent pas une revue juridique avant publication.
