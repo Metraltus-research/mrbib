@@ -1,0 +1,48 @@
+{
+  "record_id": "MRBIB-452R7RCZ",
+  "before": {
+    "type": "article-journal",
+    "DOI": "10.4060/cb2838en",
+    "publisher": "FAO",
+    "title": "AGROVOC",
+    "URL": "https://doi.org/10.4060/cb2838en",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "id": "MRBIB-452R7RCZ"
+  },
+  "after": {
+    "type": "book",
+    "DOI": "10.4060/cb2838en",
+    "publisher": "FAO",
+    "title": "AGROVOC – Semantic data interoperability on food and agriculture",
+    "URL": "https://doi.org/10.4060/cb2838en",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "id": "MRBIB-452R7RCZ",
+    "author": [
+      {
+        "literal": "Food and Agriculture Organization of the United Nations"
+      }
+    ],
+    "ISBN": "978-92-5-133831-5",
+    "language": "en",
+    "publisher-place": "Rome"
+  },
+  "reason": "Correct incomplete title and journal-article type; supply institutional author, ISBN, place and language.",
+  "sources": [
+    "FAO 2021 supplied original, title and copyright pages",
+    "https://www.fao.org/agrovoc/publications/agrovoc-semantic-data-interoperability-food-and-agriculture",
+    "https://doi.org/10.4060/cb2838en"
+  ],
+  "no_new_record": true
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.58.5",
+  "status": "candidate_unpublished",
+  "baseline": "1.58.4",
+  "total": 11907,
+  "added": 0,
+  "deleted": 0,
+  "corrected": 1,
+  "unchanged": 11906,
+  "zotero_verified": true,
+  "source_pdfs_included": false
+}
