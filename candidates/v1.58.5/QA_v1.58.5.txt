@@ -1,0 +1,2 @@
+One existing record corrected in CSL JSON, BibTeX, RIS and CSV. Counts and record identifiers preserved. Other CSL/CSV records and BibTeX/RIS blocks unchanged. Zotero existing key corrected and verified; no attachment or duplicate. Source edition 2021; PDF file creation date is not edition date.
+Candidate, not yet published on Zenodo. Only bibliographic metadata and documentation. No publisher PDF, reading sheet, manuscript, research notes, participant data or Zotero database included. Historical records are not globally re-audited. This is not an exhaustive Zotero export.
